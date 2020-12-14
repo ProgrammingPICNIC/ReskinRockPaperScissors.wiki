@@ -11,4 +11,5 @@ Coding Contributions:
   * Select the option to "Update PATH variable. Add launchers dir to the path".
   * You can also select the "Create Associations" and "Create Desktop Shortcut" if you'd like.
   * Install.
+  * Select the option to "Reboot now". Finish.
 * Select an [Open Issues](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/issues)
