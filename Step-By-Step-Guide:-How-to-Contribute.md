@@ -27,6 +27,11 @@ First Time Code Contributions:
   * Select dev in the bottom right.
   * Select "Create new branch".
   * Set the branch name to the issue number prefixed with a hashtag. Example: #20
+* Link PyCharm to GitHub
+  * Top left select File -> Version Control -> GitHub
+  * Select Add Account... in the center of the screen
+  * A browser window will open where you will Authorize with GitHub.
+  * Select OK back in PyCharm.
 * Make Changes.
   * If you are creating a new file make sure to "Add file to git" if prompted. New files should be green in the resource tree.
 * Test Changes.
@@ -36,9 +41,15 @@ First Time Code Contributions:
   * Select the checkbox for the changes you want to commit.
   * Add a concise commit message.
   * Select Commit and push.
-  * When prompted for git "Name" and "E-mail" enter your github username and email.
-  * Select Push.
-  * Log in to GitHub when prompted.
+  * An event should pop up in the bottom right saying "Pushed to new branch"
+* Submit a Pull Request(PR)
+  * Open the Pull Requests tab and select [New Pull Request](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/compare).
+  * Towards the top you will see "base: dev <- compare: dev".
+  * Change the "compare: dev" to the branch you just created.
+  * Lookover the changes one final time.
+  * Select "Create pull request".
+  * Fill out the Pull Request Template in the comment section.
+  * Submit
 
 Non Coding Contributions:
 * [Add ideas for the project](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/discussions/19)
