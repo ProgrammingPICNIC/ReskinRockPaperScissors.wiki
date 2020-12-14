@@ -26,7 +26,7 @@
 * Create a New Branch
   * Select dev in the bottom right.
   * Select "Create new branch".
-  * Set the branch name to the issue number prefixed with a hashtag. Example: #20
+  * Set the branch name to bugfix/#issueNumberHere or feature/#issueNumberHere
 * Link PyCharm to GitHub
   * Top left select File -> Version Control -> GitHub
   * Select Add Account... in the center of the screen
@@ -48,7 +48,7 @@
   * Change the "compare: dev" to the branch you just created.
   * Lookover the changes one final time.
   * Select "Create pull request".
-  * Fill out the Pull Request Template in the comment section.
+  * Fill out the Pull Request Template in the description.
   * Submit
 
 # Non Coding Contributions:
