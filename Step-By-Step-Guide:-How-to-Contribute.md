@@ -1,4 +1,4 @@
-Coding Contributions:
+First Time Code Contributions:
 * This guide is designed for use with the PyCharm IDE
   * [Download PyCharm](https://www.jetbrains.com/pycharm/download) Community Edition for your operating system.
   * Open the file after it has finished downloading.
@@ -14,6 +14,31 @@ Coding Contributions:
   * Scroll through and read the Issue's history to familiarize yourself with the task.
   * Add a comment with the general idea of how you will solve the issue.
   * If the issue is open, anyone can work on it, even if someone has posted comments on the issue.
+* Configure PyCharm IDE
+  * In the Project tab select "Get from VCS"
+  * In the URL field enter: https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors.git
+  * Select "Download and Install" if git is not installed.
+  * Select Clone.
+  * In the bottom right select <no interpreter>.
+  * The new environment option will be selected.
+  * Select the other two options for "Inherit global site-packages" and "Make available to all projects". Select OK.
+  * After installation the bottom right setting will read similar to "Python 3.8 (venv)".
+* Create a New Branch
+  * Select dev in the bottom right.
+  * Select "Create new branch".
+  * Set the branch name to the issue number prefixed with a hashtag. Example: #20
+* Make Changes.
+  * If you are creating a new file make sure to "Add file to git" if prompted. New files should be green in the resource tree.
+* Test Changes.
+* Save/Commit/Push changes
+  * Select "Commit" tab in the top left
+  * Review each file one more time
+  * Select the checkbox for the changes you want to commit.
+  * Add a concise commit message.
+  * Select Commit and push.
+  * When prompted for git "Name" and "E-mail" enter your github username and email.
+  * Select Push.
+  * Log in to GitHub when prompted.
 
 Non Coding Contributions:
 * [Add ideas for the project](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/discussions/19)
