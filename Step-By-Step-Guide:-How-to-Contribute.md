@@ -45,17 +45,11 @@
   * In the summary field, add a concise ~10 word recap of your changes.
   * In the description write a more detailed response of your changes.
   * Commit the changes
-  * Select the "Publish brach" button in the middle of the screen.
+  * Select the "Publish branch" button in the middle of the screen.
+* Submit a Pull Request(PR)
   * Select "Make a pull request".
   * Fill out the pull request template.
-* Submit a Pull Request(PR)
-  * Open the Pull Requests tab and select [New Pull Request](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/compare).
-  * Towards the top you will see "base: dev <- compare: dev".
-  * Change the "compare: dev" to the branch you just created.
-  * Lookover the changes one final time.
-  * Select "Create pull request".
-  * Fill out the Pull Request Template in the description.
-  * Submit
+  * Create PR
 # Non Coding Contributions:
 * [Add ideas for the project](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/discussions/19)
 * [Non coding issues](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/projects/5)
