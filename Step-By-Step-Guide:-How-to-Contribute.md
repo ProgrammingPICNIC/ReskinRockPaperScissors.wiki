@@ -46,9 +46,16 @@
   * If the issue is open, anyone can work on it, even if someone has posted comments on the issue.
 * Create a New Branch
   * Open GitHub Desktop
+  * Switch to the dev branch and "Fetch" and Pull in changes
   * Select Branch -> New Branch from the top menu.
-  * Name your branch feature/#{addYourIssueNumberHere}
+  * Select Dev as the head/sourch branch.
+  * Name your new branch feature/#{addYourIssueNumberHere}
   * You will always create a new branch for different changes.
+* Open Unity Hub
+  * Select the projects tab
+  * If the project is not listed select "Add" button in the top right.
+  * Navigate to your GitHub folder and select the ReskinRockPaperScissors folder.
+  * Select the project to open it.
 * Make your changes
 * Test your changes
 * Commit your changes
