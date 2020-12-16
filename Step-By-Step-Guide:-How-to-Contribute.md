@@ -1,15 +1,28 @@
 # First Time Code Contributions:
-* This guide is designed for use with the PyCharm IDE
-  * [Download PyCharm](https://www.jetbrains.com/pycharm/download) Community Edition for your operating system.
+* This guide is designed for use with Unity
+  * [Download Unity Hub](https://store.unity.com/download?ref=personal) free personal edition.
   * Open the file after it has finished downloading.
   * Select "yes" when prompted to allow the app to make changes.
-  * Keep the destination folder the default value. Select next.
-  * Select the option to "Update PATH variable. Add launchers dir to the path".
-  * You can also select the "Create Associations" and "Create Desktop Shortcut" if you'd like.
-  * Install.
-  * Select the option to "Reboot now". Finish.
+  * Agree to the terms
+  * Keep the default destination folder
+  * Select "Install"
+  * Check the "Run Unity Hub" box and then select "Finish"
+  * Allow Unity to communicate on private networks
+  * Select the "Installs" tab on the left
+  * Select "Add" in the top right
+  * Select Unity 2019.4.161 (LTS) then Next
+  * Select Microsoft Visual Studio Community 2019
+  * Select WebGL Build Support
+  * Select next
+  * Agree to the end terms and Yes to any other prompts
+  * You can move on to the next step while the download finishes
 * You will need a GitHub account
   * [Create a GitHub](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fwiki%2Fshow&source=header-repo) account
+* This guide will be using GitHub Desktop app
+  * [Download GitHub Desktop](https://desktop.github.com/) for your operating system.
+  * 
+  * 
+  * 
 * Select an [Open Issue](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/issues)
   * Scroll through and read the Issue's history to familiarize yourself with the task.
   * Add a comment with the general idea of how you will solve the issue.
