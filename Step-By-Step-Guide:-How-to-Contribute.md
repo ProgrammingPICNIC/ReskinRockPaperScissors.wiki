@@ -15,7 +15,20 @@
   * Select WebGL Build Support
   * Select next
   * Agree to the end terms and Yes to any other prompts
-  * You can move on to the next step while the download finishes
+  * After all the downloads and installs have finished, select the cog settings icon in the top right.
+  * Select the License Management tab.
+  * Select the blue "Manual Activation" button.
+  * Select the blue "Save license request" button.
+  * After saving the file, select license.unity3d.com/manual
+  * Select the "Create a unity ID link".
+  * After verifying your email you will need to visit license.unity3d.com/manual again.
+  * Browse and find your license file
+  * Select Unity Personal Edition
+  * Select the "I dont use Unity in a professional capacity"
+  * Download the license file
+  * Open Unity Hub again
+  * Click "Next" in the Manual Activation screen.
+  * Browse to your DOWNLOADS directory and select the license that you downloaded from Unity.
 * You will need a GitHub account
   * [Create a GitHub](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fwiki%2Fshow&source=header-repo) account
 * This guide will be using GitHub Desktop app
