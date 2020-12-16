@@ -32,9 +32,22 @@
   * Add a comment with the general idea of how you will solve the issue.
   * If the issue is open, anyone can work on it, even if someone has posted comments on the issue.
 * Create a New Branch
-  * Select dev in the bottom right.
-  * Select "Create new branch".
-  * Set the branch name to bugfix/#issueNumberHere or feature/#issueNumberHere
+  * Open GitHub Desktop
+  * Select Branch -> New Branch from the top menu.
+  * Name your branch feature/#{addYourIssueNumberHere}
+  * You will always create a new branch for different changes.
+* Make your changes
+* Test your changes
+* Commit your changes
+  * Open GitHub Desktop
+  * Ensure your current branch at the top is the one that has your changes.
+  * Review your changes one last time.
+  * In the summary field, add a concise ~10 word recap of your changes.
+  * In the description write a more detailed response of your changes.
+  * Commit the changes
+  * Select the "Publish brach" button in the middle of the screen.
+  * Select "Make a pull request".
+  * Fill out the pull request template.
 * Submit a Pull Request(PR)
   * Open the Pull Requests tab and select [New Pull Request](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/compare).
   * Towards the top you will see "base: dev <- compare: dev".
@@ -43,7 +56,6 @@
   * Select "Create pull request".
   * Fill out the Pull Request Template in the description.
   * Submit
-
 # Non Coding Contributions:
 * [Add ideas for the project](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/discussions/19)
 * [Non coding issues](https://github.com/ProgrammingPICNIC/ReskinRockPaperScissors/projects/5)
